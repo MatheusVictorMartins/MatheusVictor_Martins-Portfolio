@@ -1,0 +1,36 @@
+@import "tailwindcss";
+@import "@nuxt/ui";
+
+/* Tailwind variables */
+@theme {
+	/* Color */
+	--color-idv-blue-1: #090d15;
+	--color-idv-blue-2: #324266;
+	--color-idv-blue-3: #437184;
+	--color-idv-blue-4: #81cfd2;
+	--color-idv-blue-5: #acf4cd;
+	--color-txtbor-blue-1: #ddfde1;
+	--color-txtbor-blue-2: #ebfee9;
+	--color-txtbor-blue-3: #f5fef0;
+	/* Spacing */
+	--spacing: 0.3125rem;
+	/* Font and Text */
+	--font-text: "Roboto", sans-serif;
+	--font-title: "IBM Plex Mono", monospace;
+	--text-text-t: 0.5rem;
+	--text-text-sm: 0.75rem;
+	--text-text-md: 1rem;
+	--text-text-lg: 1.25rem;
+	--text-text-xl: 1.5rem;
+	--text-title-t: 1.5rem;
+	--text-title-sm: 2rem;
+	--text-title-md: 2.625rem;
+	--text-title-lg: 3rem;
+	--text-title-xl: 4.5rem;
+	/* Border Radius */
+	--radius-border-t: 0.625rem;
+	--radius-border-m: 1.25rem;
+	--radius-border-l: 2.5rem;
+	/* Breakpoints */
+	--breakpoint-xs: 27.5rem;
+}
