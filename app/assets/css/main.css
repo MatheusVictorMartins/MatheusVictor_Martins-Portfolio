@@ -17,6 +17,17 @@
 		#437184 48.08%,
 		#81cfd2 100%
 	);
+	--linear-blue-4: linear-gradient(46deg, #324266 5.23%, #81cfd2 97.02%);
+
+	/* Radial colors */
+	--radial-blue-1: radial-gradient(
+		ellipse 60% 70% at 50% 50%,
+		color-mix(in srgb, var(--color-idv-blue-4) 45%, transparent) 0%,
+		color-mix(in srgb, var(--color-idv-blue-3) 40%, transparent) 18%,
+		color-mix(in srgb, var(--color-idv-blue-2) 30%, transparent) 42%,
+		color-mix(in srgb, var(--color-idv-blue-1) 5%, transparent) 68%,
+		color-mix(in srgb, var(--color-idv-blue-1) 0%, transparent) 86%
+	);
 }
 
 /* Tailwind variables */
@@ -91,11 +102,41 @@ body {
 	.bg-linear-blue-3 {
 		background: var(--linear-blue-3);
 	}
+	.bg-linear-blue-4 {
+		background: var(--linear-blue-4);
+	}
+	.bg-radial-blue-1 {
+		background: var(--radial-blue-1);
+	}
 }
 
 /* Components preset */
 
 @layer components {
+	/* Titles */
+	.title__default {
+		@apply text-txtbor-blue-3 font-title;
+	}
+
+	h1.title__default {
+		@apply text-title-md;
+	}
+	h2.title__default {
+		@apply text-title-sm;
+	}
+	h3.title__default {
+		@apply text-title-t;
+	}
+
+	h2.homepage__section-title {
+		@apply text-center;
+	}
+
+	/* Text */
+	p.text__default {
+		@apply text-text-md text-txtbor-blue-3 font-text;
+	}
+
 	/* Buttons / Links */
 	button.button__default {
 		@apply flex items-center justify-center gap-1 font-text text-text-md text-txtbor-blue-3 font-medium;
@@ -104,7 +145,7 @@ body {
 	NuxtLink.link__default,
 	a.link__default,
 	RouterLink.link__default {
-		@apply inline-flex items-center gap-1 font-text text-text-md text-shadow-txtbor-blue-3;
+		@apply inline-flex items-center gap-1 font-text text-text-md text-txtbor-blue-3;
 	}
 
 	/* Icons */
@@ -120,7 +161,7 @@ body {
 			linear-gradient(#fff 0 0);
 		mask-composite: xor;
 	}
-	.border__linear-blue-1::before {
+	.border__linear-blue-2::before {
 		@apply content-[''] absolute inset-0 p-px rounded-[inherit] bg-(image:--linear-blue-2) pointer-events-none mask-exclude;
 		mask:
 			linear-gradient(#fff 0 0) content-box,
@@ -133,5 +174,35 @@ body {
 			linear-gradient(#fff 0 0) content-box,
 			linear-gradient(#fff 0 0);
 		mask-composite: xor;
+	}
+	.decoration__radial-effect-1-bottom-center::before {
+		@apply content-[''] absolute rounded-full bg-(image:--radial-blue-1) w-full h-full pointer-events-none top-[50%] -z-10;
+	}
+
+	div.line__horizontal {
+		@apply block w-full h-px rounded-border-l bg-txtbor-blue-1;
+	}
+	div.line__vertical {
+		@apply block w-px self-stretch rounded-border-l bg-txtbor-blue-1;
+	}
+
+	/* Padding */
+	.padding__y-sm {
+		@apply py-3;
+	}
+	.padding__y-md {
+		@apply py-5;
+	}
+	.padding__x-sm {
+		@apply px-3;
+	}
+	.padding__x-md {
+		@apply px-5;
+	}
+	.padding__sm {
+		@apply p-3;
+	}
+	.padding__md {
+		@apply p-5;
 	}
 }

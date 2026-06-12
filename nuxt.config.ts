@@ -13,5 +13,5 @@ export default defineNuxtConfig({
 		"~/assets/css/main.css",
 		"animate.css/animate.min.css",
 	],
-	modules: ["@nuxt/ui", "@vueuse/nuxt"],
+	modules: ["@nuxt/ui", "@vueuse/nuxt", "@tsparticles/nuxt4"],
 });

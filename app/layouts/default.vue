@@ -1,8 +1,8 @@
 <template>
 	<div
-		class="layoutDefault__main-container px-5 pt-5 min-h-dvh grid grid-rows-[auto_1fr]"
+		class="layoutDefault__main-container px-5 min-h-dvh grid grid-rows-[auto_1fr]"
 	>
-		<LayoutHeader ref="header" />
+		<LayoutHeader ref="el" />
 		<main class="layoutDefault__main min-w-0">
 			<slot />
 		</main>
@@ -10,9 +10,14 @@
 </template>
 
 <script setup lang="ts">
-const el = useTemplateRef("header");
-const { height } = useElementSize(el);
-
+import { useElementSize } from "@vueuse/core";
+import { useTemplateRef } from "vue";
+const el = useTemplateRef("el");
+const { height } = useElementSize(
+	el,
+	{ width: 0, height: 0 },
+	{ box: "border-box" },
+);
 onMounted(() => {
 	watch(
 		height,
