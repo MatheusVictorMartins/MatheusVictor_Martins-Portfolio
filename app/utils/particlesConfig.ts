@@ -5,7 +5,7 @@ export const options: ISourceOptions = {
 	background: { color: "#090d15" },
 	particles: {
 		number: {
-			value: 100,
+			value: 50,
 			density: {
 				enable: true,
 			},
@@ -14,24 +14,20 @@ export const options: ISourceOptions = {
 			value: "#f5fef0",
 		},
 		shape: {
-			type: ["circle", "polygon"],
+			type: ["circle", "polygon", "triangle"],
 		},
 		opacity: {
 			value: 0.6,
 		},
 		size: {
-			value: { min: 1, max: 2 },
+			value: { min: 2, max: 5 },
 		},
 		links: {
-			enable: true,
-			distance: 200,
-			color: "#ffffff",
-			opacity: 0.4,
-			width: 1,
+			enable: false,
 		},
 		move: {
 			enable: true,
-			speed: 3,
+			speed: 1,
 			direction: "none",
 			random: true,
 			straight: false,
@@ -42,7 +38,7 @@ export const options: ISourceOptions = {
 		events: {
 			onHover: {
 				enable: true,
-				mode: "grab",
+				mode: "bubble",
 			},
 			onClick: {
 				enable: true,
@@ -50,11 +46,11 @@ export const options: ISourceOptions = {
 			},
 		},
 		modes: {
-			grab: {
-				distance: 150,
-				lineLinked: {
-					opacity: 1,
-				},
+			bubble: {
+				distance: 250,
+				duration: 2,
+				opacity: 0,
+				speed: 3,
 			},
 		},
 	},
