@@ -1,6 +1,24 @@
 @import "tailwindcss";
 @import "@nuxt/ui";
 
+/* CSS variables */
+:root {
+	/* Linear colors */
+	--linear-blue-1: linear-gradient(92deg, #437184 0.43%, #81cfd2 99.69%);
+	--linear-blue-2: linear-gradient(
+		90deg,
+		rgba(50, 66, 102, 0.5) 0%,
+		rgba(67, 113, 132, 0.5) 48.56%,
+		rgba(50, 66, 102, 0.5) 100%
+	);
+	--linear-blue-3: linear-gradient(
+		90deg,
+		#81cfd2 0%,
+		#437184 48.08%,
+		#81cfd2 100%
+	);
+}
+
 /* Tailwind variables */
 @theme {
 	/* Color */
@@ -27,10 +45,93 @@
 	--text-title-md: 2.625rem;
 	--text-title-lg: 3rem;
 	--text-title-xl: 4.5rem;
+	--text-icon-t: 1rem;
+	--text-icon-sm: 1.25rem;
+	--text-icon-md: 1.5rem;
+	--text-icon-lg: 3rem;
+	--text-icon-xl: 3.75rem;
 	/* Border Radius */
 	--radius-border-t: 0.625rem;
 	--radius-border-m: 1.25rem;
 	--radius-border-l: 2.5rem;
 	/* Breakpoints */
 	--breakpoint-xs: 27.5rem;
+}
+
+/* Basic reset */
+*,
+*::before,
+*::after {
+	@apply box-border;
+}
+strong {
+	font: inherit;
+}
+body {
+	@apply leading-none;
+}
+
+/* Default settings */
+html {
+	scroll-behavior: smooth;
+}
+
+body {
+	@apply bg-idv-blue-1;
+}
+
+/* Utilities preset */
+@layer utilities {
+	.bg-linear-blue-1 {
+		background: var(--linear-blue-1);
+	}
+	.bg-linear-blue-2 {
+		background: var(--linear-blue-2);
+	}
+	.bg-linear-blue-3 {
+		background: var(--linear-blue-3);
+	}
+}
+
+/* Components preset */
+
+@layer components {
+	/* Buttons / Links */
+	button.button__default {
+		@apply flex items-center justify-center gap-1 font-text text-text-md text-txtbor-blue-3 font-medium;
+	}
+
+	NuxtLink.link__default,
+	a.link__default,
+	RouterLink.link__default {
+		@apply inline-flex items-center gap-1 font-text text-text-md text-shadow-txtbor-blue-3;
+	}
+
+	/* Icons */
+	*.icon__default {
+		@apply text-txtbor-blue-3 text-icon-md;
+	}
+
+	/* Decoration */
+	.border__linear-blue-1::before {
+		@apply content-[''] absolute inset-0 p-px rounded-[inherit] bg-(image:--linear-blue-1) pointer-events-none mask-exclude;
+		mask:
+			linear-gradient(#fff 0 0) content-box,
+			linear-gradient(#fff 0 0);
+		mask-composite: xor;
+	}
+	.border__linear-blue-1::before {
+		@apply content-[''] absolute inset-0 p-px rounded-[inherit] bg-(image:--linear-blue-2) pointer-events-none mask-exclude;
+		mask:
+			linear-gradient(#fff 0 0) content-box,
+			linear-gradient(#fff 0 0);
+		mask-composite: xor;
+	}
+	.border__linear-blue-3::before {
+		@apply content-[''] absolute inset-0 p-px rounded-[inherit] bg-(image:--linear-blue-3) pointer-events-none mask-exclude;
+		mask:
+			linear-gradient(#fff 0 0) content-box,
+			linear-gradient(#fff 0 0);
+		mask-composite: xor;
+	}
 }
