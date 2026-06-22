@@ -23,6 +23,7 @@
     "vue-router": "^5.1.0"
   },
   "devDependencies": {
-    "@iconify-json/carbon": "^1.2.23"
+    "@iconify-json/carbon": "^1.2.23",
+    "@iconify-json/skill-icons": "^1.2.4"
   }
 }

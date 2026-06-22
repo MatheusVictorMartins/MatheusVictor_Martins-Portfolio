@@ -6,6 +6,7 @@
 		<main class="layoutDefault__main min-w-0">
 			<slot />
 		</main>
+		<LayoutFooter class="mt-20" />
 	</div>
 </template>
 

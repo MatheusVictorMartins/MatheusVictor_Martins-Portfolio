@@ -21,7 +21,7 @@
 
 	/* Radial colors */
 	--radial-blue-1: radial-gradient(
-		ellipse 60% 70% at 50% 50%,
+		ellipse 60% 40% at 50% 50%,
 		color-mix(in srgb, var(--color-idv-blue-4) 45%, transparent) 0%,
 		color-mix(in srgb, var(--color-idv-blue-3) 40%, transparent) 18%,
 		color-mix(in srgb, var(--color-idv-blue-2) 30%, transparent) 42%,
@@ -67,6 +67,9 @@
 	--radius-border-l: 2.5rem;
 	/* Breakpoints */
 	--breakpoint-xs: 27.5rem;
+	/* Shadows */
+	--shadow-1: 0 -55px 40px 5px rgba(9, 13, 21, 0.7) inset;
+	--shadow-2: 0 0 30px 5px rgba(50, 66, 102, 0.25) inset;
 }
 
 /* Basic reset */

@@ -1,6 +1,6 @@
 <template>
-	<li class="stackItem__list-item">
-		<Icon :name="stackIcon" class="text-icon-xl" />
+	<li class="stackItem__list-item p-4 border border-idv-blue-2 rounded-full">
+		<Icon :name="stackIcon" class="text-icon-lg" />
 	</li>
 </template>
 
