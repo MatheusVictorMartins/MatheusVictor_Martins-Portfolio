@@ -5,7 +5,7 @@
 		<ClientOnly>
 			<vue-particles
 				id="homepage__tsparticles"
-				class="h-full absolute -z-999"
+				class="h-[calc(100dvh+var(--header-height))] w-full absolute -z-999"
 				:options="options"
 				@particles-loaded="particlesLoaded""
 			/>

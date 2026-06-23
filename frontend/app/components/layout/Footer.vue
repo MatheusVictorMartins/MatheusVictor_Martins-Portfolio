@@ -1,8 +1,8 @@
 <template>
-	<footer class="footer__main-footer relative flex flex-col items-center">
+	<footer class="footer__main-footer flex flex-col items-center">
 		<CommonLogo :logo-size="0" />
 		<div
-			class="footer__links-main-container grid grid-cols-[0.8fr_auto] grid-rows-2 w-full mt-10 gap-5 justify-between mb-20"
+			class="footer__links-main-container grid grid-cols-[0.8fr_auto] grid-rows-2 w-full mt-10 gap-5 justify-between mb-5 px-5"
 		>
 			<div class="footer__social-media-container flex flex-col gap-3">
 				<h3 class="title__default mb-5">Social media</h3>
@@ -93,7 +93,7 @@
 			</div>
 		</div>
 		<div
-			class="footer__final-message-container w-dvw absolute bottom-0 flex items-center justify-center py-5 bg-idv-blue-4"
+			class="footer__final-message-container w-full bottom-0 flex items-center justify-center py-5 bg-idv-blue-4"
 		>
 			<p class="text__default">
 				Built and designed by
